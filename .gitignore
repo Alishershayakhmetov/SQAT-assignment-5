@@ -1,0 +1,5 @@
+/.venv
+/logs
+report.html
+/__pycache__
+/.idea
